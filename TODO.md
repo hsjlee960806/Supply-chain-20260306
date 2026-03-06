@@ -1,0 +1,22 @@
+# 開發任務清單 (TODO.md)
+
+- [x] 1. 環境建置與依賴安裝 (requirements.txt)
+- [x] 2. 資料庫模組開發 (database.py)
+    - [x] 定義 Part, Forecast, OpenPO, Inventory 模型
+    - [x] 實作資料庫初始化與 Session 取得
+- [x] 3. 資料同步與模擬服務 (sync_service.py)
+    - [x] 實作模擬 ERP 數據產生邏輯
+    - [x] 實作數據同步至 SQLite 的功能
+- [x] 4. 淨需求運算核心 (engine.py)
+    - [x] 實作週別庫存抵扣邏輯 (Netting Engine)
+    - [x] 實作 Action Message (New Order, Cancel, etc.) 生成邏輯
+- [x] 5. 使用者介面開發 (app.py)
+    - [x] 建立側邊欄導航
+    - [x] 實作數據同步介面
+    - [x] 實作採購建議儀表板 (Action Board)
+    - [x] 實作零件詳情視圖 (Supply-Demand View)
+- [x] 6. 報表導出功能 (exporter.py)
+    - [x] 實作 Excel 導出功能
+- [x] 7. 系統測試與整合驗證
+    - [x] 驗證 Netting 計算準確性
+    - [x] 測試 UI 流程順暢度

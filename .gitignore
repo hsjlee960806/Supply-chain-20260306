@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Database
+*.db
+
+# Streamlit
+.streamlit/
+
+# Excel / Temporary files
+*.xlsx
+~*
